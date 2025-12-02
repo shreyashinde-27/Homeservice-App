@@ -21,7 +21,7 @@ CREATE TABLE bookings (
   service_name VARCHAR(100),
   payment_method VARCHAR(50)
 );
--------------------------------------------------------
+-------------------------------------------------------------------------------------
 
 3. Install backend dependencies:
    npm install express pg cors body-parser
@@ -36,5 +36,4 @@ CREATE TABLE bookings (
    - POST /api/bookings → for booking submission
    - GET /api/bookings/services → fetch all available services
 
-   # Update: Improved project description on 30 Oct 2025
-
+   # Update: Improved project description on 30 Oct 2025.
